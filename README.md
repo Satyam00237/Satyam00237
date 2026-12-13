@@ -88,7 +88,6 @@
     width="85%"
   />
 </p>
----
 
 ## 🐍 Contribution Activity
 
